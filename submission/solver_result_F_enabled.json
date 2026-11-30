@@ -1,0 +1,1940 @@
+{
+  "generatedBy": "tests/solverReport.ts",
+  "solver": "highs-js 1.16.0 (HiGHS WebAssembly)",
+  "fixture": "TV-PYC-91-v1",
+  "synthetic": true,
+  "currency": "EGP",
+  "policy": {
+    "version": "POL-1",
+    "reserve": 30000,
+    "horizonDays": 91,
+    "objectiveOrder": [
+      "minimize_max_negative_cash",
+      "minimize_max_reserve_shortfall",
+      "minimize_economic_cost",
+      "minimize_action_count",
+      "stable_id_tie_break"
+    ]
+  },
+  "eligibility": {
+    "A": "eligible",
+    "B": "eligible",
+    "C": "eligible",
+    "F": "eligible"
+  },
+  "strict": {
+    "runId": "HIGHS-S-ABCF",
+    "engine": "HiGHS MILP (WebAssembly)",
+    "mode": "strict",
+    "status": "OPTIMAL",
+    "targetMet": true,
+    "partial": false,
+    "selected": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "stages": [
+      {
+        "name": "min economic cost (reserve met)",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": 2100
+      },
+      {
+        "name": "min action count",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": 4
+      },
+      {
+        "name": "stable id tie-break",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": -15
+      }
+    ],
+    "elapsedMs": 4.38,
+    "eligible": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "excluded": [],
+    "proof": "HiGHS reported Optimal for every lexicographic stage with mip_rel_gap = 0 (within solver tolerances) for this modeled objective and constraint set only.",
+    "model": "101 LP lines (see model field in app export)",
+    "injected": false
+  },
+  "diagnostic": {
+    "runId": "HIGHS-D-ABCF",
+    "engine": "HiGHS MILP (WebAssembly)",
+    "mode": "diagnostic",
+    "status": "OPTIMAL",
+    "targetMet": true,
+    "partial": false,
+    "selected": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "stages": [
+      {
+        "name": "min max negative cash n",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": 0
+      },
+      {
+        "name": "min max reserve gap g",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": 0
+      },
+      {
+        "name": "min economic cost",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": 2100
+      },
+      {
+        "name": "min action count",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": 4
+      },
+      {
+        "name": "stable id tie-break",
+        "status": "OPTIMAL",
+        "rawStatus": "Optimal",
+        "objective": -15
+      }
+    ],
+    "elapsedMs": 6.81,
+    "eligible": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "excluded": [],
+    "proof": "HiGHS reported Optimal for every lexicographic stage with mip_rel_gap = 0 (within solver tolerances) for this modeled objective and constraint set only.",
+    "model": "195 LP lines (see model field in app export)",
+    "injected": false
+  },
+  "oracleAgreement": {
+    "strict": true,
+    "diagnosticSelection": true
+  },
+  "beamBenchmark": {
+    "runId": "BEAM-ABCF",
+    "engine": "Beam search benchmark (D3 width 8, depth 4)",
+    "mode": "heuristic",
+    "status": "FEASIBLE",
+    "targetMet": true,
+    "partial": false,
+    "selected": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "stages": [
+      {
+        "name": "beam",
+        "status": "FEASIBLE",
+        "rawStatus": "15 plans explored",
+        "objective": null
+      }
+    ],
+    "elapsedMs": 2.08,
+    "eligible": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "excluded": [],
+    "proof": "Heuristic. Not a proof of optimality or infeasibility.",
+    "explored": 15,
+    "best": {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "F"
+      ],
+      "key": "A+B+C+F",
+      "path": {
+        "opening": 24000000,
+        "reserve": 3000000,
+        "days": [
+          {
+            "day": 1,
+            "date": "2027-01-04",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 24000000,
+            "eventIds": []
+          },
+          {
+            "day": 2,
+            "date": "2027-01-05",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 24000000,
+            "eventIds": []
+          },
+          {
+            "day": 3,
+            "date": "2027-01-06",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 24000000,
+            "eventIds": []
+          },
+          {
+            "day": 4,
+            "date": "2027-01-07",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 24000000,
+            "eventIds": []
+          },
+          {
+            "day": 5,
+            "date": "2027-01-08",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 24000000,
+            "eventIds": []
+          },
+          {
+            "day": 6,
+            "date": "2027-01-09",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 24000000,
+            "eventIds": []
+          },
+          {
+            "day": 7,
+            "date": "2027-01-10",
+            "week": 1,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 3000000,
+            "closing": 21000000,
+            "eventIds": [
+              "CE-BASE-07"
+            ]
+          },
+          {
+            "day": 8,
+            "date": "2027-01-11",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 21000000,
+            "eventIds": []
+          },
+          {
+            "day": 9,
+            "date": "2027-01-12",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 21000000,
+            "eventIds": []
+          },
+          {
+            "day": 10,
+            "date": "2027-01-13",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 21000000,
+            "eventIds": []
+          },
+          {
+            "day": 11,
+            "date": "2027-01-14",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 21000000,
+            "eventIds": []
+          },
+          {
+            "day": 12,
+            "date": "2027-01-15",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 21000000,
+            "eventIds": []
+          },
+          {
+            "day": 13,
+            "date": "2027-01-16",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 21000000,
+            "eventIds": []
+          },
+          {
+            "day": 14,
+            "date": "2027-01-17",
+            "week": 2,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 17000000,
+            "eventIds": [
+              "CE-BASE-14"
+            ]
+          },
+          {
+            "day": 15,
+            "date": "2027-01-18",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 17000000,
+            "eventIds": []
+          },
+          {
+            "day": 16,
+            "date": "2027-01-19",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 17000000,
+            "eventIds": []
+          },
+          {
+            "day": 17,
+            "date": "2027-01-20",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 17000000,
+            "eventIds": []
+          },
+          {
+            "day": 18,
+            "date": "2027-01-21",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 17000000,
+            "eventIds": []
+          },
+          {
+            "day": 19,
+            "date": "2027-01-22",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 17000000,
+            "eventIds": []
+          },
+          {
+            "day": 20,
+            "date": "2027-01-23",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 17000000,
+            "eventIds": []
+          },
+          {
+            "day": 21,
+            "date": "2027-01-24",
+            "week": 3,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 13000000,
+            "eventIds": [
+              "CE-BASE-21"
+            ]
+          },
+          {
+            "day": 22,
+            "date": "2027-01-25",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 13000000,
+            "eventIds": []
+          },
+          {
+            "day": 23,
+            "date": "2027-01-26",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 13000000,
+            "eventIds": []
+          },
+          {
+            "day": 24,
+            "date": "2027-01-27",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 13000000,
+            "eventIds": []
+          },
+          {
+            "day": 25,
+            "date": "2027-01-28",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 13000000,
+            "eventIds": []
+          },
+          {
+            "day": 26,
+            "date": "2027-01-29",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 13000000,
+            "eventIds": []
+          },
+          {
+            "day": 27,
+            "date": "2027-01-30",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 13000000,
+            "eventIds": []
+          },
+          {
+            "day": 28,
+            "date": "2027-01-31",
+            "week": 4,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 9000000,
+            "eventIds": [
+              "CE-BASE-28"
+            ]
+          },
+          {
+            "day": 29,
+            "date": "2027-02-01",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9000000,
+            "eventIds": []
+          },
+          {
+            "day": 30,
+            "date": "2027-02-02",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9000000,
+            "eventIds": []
+          },
+          {
+            "day": 31,
+            "date": "2027-02-03",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9000000,
+            "eventIds": []
+          },
+          {
+            "day": 32,
+            "date": "2027-02-04",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9000000,
+            "eventIds": []
+          },
+          {
+            "day": 33,
+            "date": "2027-02-05",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9000000,
+            "eventIds": []
+          },
+          {
+            "day": 34,
+            "date": "2027-02-06",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9000000,
+            "eventIds": []
+          },
+          {
+            "day": 35,
+            "date": "2027-02-07",
+            "week": 5,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 5000000,
+            "eventIds": [
+              "CE-BASE-35"
+            ]
+          },
+          {
+            "day": 36,
+            "date": "2027-02-08",
+            "week": 6,
+            "opening": 5000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 5000000,
+            "eventIds": []
+          },
+          {
+            "day": 37,
+            "date": "2027-02-09",
+            "week": 6,
+            "opening": 5000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 5000000,
+            "eventIds": []
+          },
+          {
+            "day": 38,
+            "date": "2027-02-10",
+            "week": 6,
+            "opening": 5000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 5000000,
+            "eventIds": []
+          },
+          {
+            "day": 39,
+            "date": "2027-02-11",
+            "week": 6,
+            "opening": 5000000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 5000000,
+            "eventIds": []
+          },
+          {
+            "day": 40,
+            "date": "2027-02-12",
+            "week": 6,
+            "opening": 5000000,
+            "inflow": 7000000,
+            "outflow": 8500000,
+            "closing": 3500000,
+            "eventIds": [
+              "CE-PAYROLL-40",
+              "CE-TAX-40",
+              "CE-SUP-40",
+              "CE-SPEND-40",
+              "A-NEW",
+              "B-REV",
+              "C-REV",
+              "F-DRAW"
+            ]
+          },
+          {
+            "day": 41,
+            "date": "2027-02-13",
+            "week": 6,
+            "opening": 3500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 3500000,
+            "eventIds": []
+          },
+          {
+            "day": 42,
+            "date": "2027-02-14",
+            "week": 6,
+            "opening": 3500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 3500000,
+            "eventIds": []
+          },
+          {
+            "day": 43,
+            "date": "2027-02-15",
+            "week": 7,
+            "opening": 3500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 3500000,
+            "eventIds": []
+          },
+          {
+            "day": 44,
+            "date": "2027-02-16",
+            "week": 7,
+            "opening": 3500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 3500000,
+            "eventIds": []
+          },
+          {
+            "day": 45,
+            "date": "2027-02-17",
+            "week": 7,
+            "opening": 3500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 3500000,
+            "eventIds": []
+          },
+          {
+            "day": 46,
+            "date": "2027-02-18",
+            "week": 7,
+            "opening": 3500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 3500000,
+            "eventIds": []
+          },
+          {
+            "day": 47,
+            "date": "2027-02-19",
+            "week": 7,
+            "opening": 3500000,
+            "inflow": 8000000,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": [
+              "CE-OTHER-IN-47"
+            ]
+          },
+          {
+            "day": 48,
+            "date": "2027-02-20",
+            "week": 7,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": []
+          },
+          {
+            "day": 49,
+            "date": "2027-02-21",
+            "week": 7,
+            "opening": 11500000,
+            "inflow": 2500000,
+            "outflow": 2500000,
+            "closing": 11500000,
+            "eventIds": [
+              "CE-AR-A-49",
+              "A-REV"
+            ]
+          },
+          {
+            "day": 50,
+            "date": "2027-02-22",
+            "week": 8,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": []
+          },
+          {
+            "day": 51,
+            "date": "2027-02-23",
+            "week": 8,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": []
+          },
+          {
+            "day": 52,
+            "date": "2027-02-24",
+            "week": 8,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": []
+          },
+          {
+            "day": 53,
+            "date": "2027-02-25",
+            "week": 8,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": []
+          },
+          {
+            "day": 54,
+            "date": "2027-02-26",
+            "week": 8,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 11500000,
+            "eventIds": []
+          },
+          {
+            "day": 55,
+            "date": "2027-02-27",
+            "week": 8,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 1800000,
+            "closing": 9700000,
+            "eventIds": [
+              "B-NEW"
+            ]
+          },
+          {
+            "day": 56,
+            "date": "2027-02-28",
+            "week": 8,
+            "opening": 9700000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9700000,
+            "eventIds": []
+          },
+          {
+            "day": 57,
+            "date": "2027-03-01",
+            "week": 9,
+            "opening": 9700000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9700000,
+            "eventIds": []
+          },
+          {
+            "day": 58,
+            "date": "2027-03-02",
+            "week": 9,
+            "opening": 9700000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9700000,
+            "eventIds": []
+          },
+          {
+            "day": 59,
+            "date": "2027-03-03",
+            "week": 9,
+            "opening": 9700000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 9700000,
+            "eventIds": []
+          },
+          {
+            "day": 60,
+            "date": "2027-03-04",
+            "week": 9,
+            "opening": 9700000,
+            "inflow": 0,
+            "outflow": 1200000,
+            "closing": 8500000,
+            "eventIds": [
+              "C-NEW"
+            ]
+          },
+          {
+            "day": 61,
+            "date": "2027-03-05",
+            "week": 9,
+            "opening": 8500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8500000,
+            "eventIds": []
+          },
+          {
+            "day": 62,
+            "date": "2027-03-06",
+            "week": 9,
+            "opening": 8500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8500000,
+            "eventIds": []
+          },
+          {
+            "day": 63,
+            "date": "2027-03-07",
+            "week": 9,
+            "opening": 8500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8500000,
+            "eventIds": []
+          },
+          {
+            "day": 64,
+            "date": "2027-03-08",
+            "week": 10,
+            "opening": 8500000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8500000,
+            "eventIds": []
+          },
+          {
+            "day": 65,
+            "date": "2027-03-09",
+            "week": 10,
+            "opening": 8500000,
+            "inflow": 0,
+            "outflow": 110000,
+            "closing": 8390000,
+            "eventIds": [
+              "A-FEE",
+              "B-FEE"
+            ]
+          },
+          {
+            "day": 66,
+            "date": "2027-03-10",
+            "week": 10,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 67,
+            "date": "2027-03-11",
+            "week": 10,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 68,
+            "date": "2027-03-12",
+            "week": 10,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 69,
+            "date": "2027-03-13",
+            "week": 10,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 70,
+            "date": "2027-03-14",
+            "week": 10,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 71,
+            "date": "2027-03-15",
+            "week": 11,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 72,
+            "date": "2027-03-16",
+            "week": 11,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 73,
+            "date": "2027-03-17",
+            "week": 11,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 74,
+            "date": "2027-03-18",
+            "week": 11,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 8390000,
+            "eventIds": []
+          },
+          {
+            "day": 75,
+            "date": "2027-03-19",
+            "week": 11,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 1600000,
+            "closing": 6790000,
+            "eventIds": [
+              "F-REPAY"
+            ]
+          },
+          {
+            "day": 76,
+            "date": "2027-03-20",
+            "week": 11,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 77,
+            "date": "2027-03-21",
+            "week": 11,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 78,
+            "date": "2027-03-22",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 79,
+            "date": "2027-03-23",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 80,
+            "date": "2027-03-24",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 81,
+            "date": "2027-03-25",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 82,
+            "date": "2027-03-26",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 83,
+            "date": "2027-03-27",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 84,
+            "date": "2027-03-28",
+            "week": 12,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 85,
+            "date": "2027-03-29",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 86,
+            "date": "2027-03-30",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 87,
+            "date": "2027-03-31",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 88,
+            "date": "2027-04-01",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 89,
+            "date": "2027-04-02",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 90,
+            "date": "2027-04-03",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          },
+          {
+            "day": 91,
+            "date": "2027-04-04",
+            "week": 13,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "eventIds": []
+          }
+        ],
+        "weeks": [
+          {
+            "week": 1,
+            "startDay": 1,
+            "endDay": 7,
+            "opening": 24000000,
+            "inflow": 0,
+            "outflow": 3000000,
+            "closing": 21000000,
+            "minClosing": 21000000
+          },
+          {
+            "week": 2,
+            "startDay": 8,
+            "endDay": 14,
+            "opening": 21000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 17000000,
+            "minClosing": 17000000
+          },
+          {
+            "week": 3,
+            "startDay": 15,
+            "endDay": 21,
+            "opening": 17000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 13000000,
+            "minClosing": 13000000
+          },
+          {
+            "week": 4,
+            "startDay": 22,
+            "endDay": 28,
+            "opening": 13000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 9000000,
+            "minClosing": 9000000
+          },
+          {
+            "week": 5,
+            "startDay": 29,
+            "endDay": 35,
+            "opening": 9000000,
+            "inflow": 0,
+            "outflow": 4000000,
+            "closing": 5000000,
+            "minClosing": 5000000
+          },
+          {
+            "week": 6,
+            "startDay": 36,
+            "endDay": 42,
+            "opening": 5000000,
+            "inflow": 7000000,
+            "outflow": 8500000,
+            "closing": 3500000,
+            "minClosing": 3500000
+          },
+          {
+            "week": 7,
+            "startDay": 43,
+            "endDay": 49,
+            "opening": 3500000,
+            "inflow": 10500000,
+            "outflow": 2500000,
+            "closing": 11500000,
+            "minClosing": 3500000
+          },
+          {
+            "week": 8,
+            "startDay": 50,
+            "endDay": 56,
+            "opening": 11500000,
+            "inflow": 0,
+            "outflow": 1800000,
+            "closing": 9700000,
+            "minClosing": 9700000
+          },
+          {
+            "week": 9,
+            "startDay": 57,
+            "endDay": 63,
+            "opening": 9700000,
+            "inflow": 0,
+            "outflow": 1200000,
+            "closing": 8500000,
+            "minClosing": 8500000
+          },
+          {
+            "week": 10,
+            "startDay": 64,
+            "endDay": 70,
+            "opening": 8500000,
+            "inflow": 0,
+            "outflow": 110000,
+            "closing": 8390000,
+            "minClosing": 8390000
+          },
+          {
+            "week": 11,
+            "startDay": 71,
+            "endDay": 77,
+            "opening": 8390000,
+            "inflow": 0,
+            "outflow": 1600000,
+            "closing": 6790000,
+            "minClosing": 6790000
+          },
+          {
+            "week": 12,
+            "startDay": 78,
+            "endDay": 84,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "minClosing": 6790000
+          },
+          {
+            "week": 13,
+            "startDay": 85,
+            "endDay": 91,
+            "opening": 6790000,
+            "inflow": 0,
+            "outflow": 0,
+            "closing": 6790000,
+            "minClosing": 6790000
+          }
+        ],
+        "low": 3500000,
+        "lowDay": 40,
+        "firstBreachDay": null,
+        "firstNegativeDay": null,
+        "negativeShortfall": 0,
+        "reserveGap": 0,
+        "ending": 6790000,
+        "events": [
+          {
+            "id": "CE-BASE-07",
+            "economicEventId": "BASE-07",
+            "day": 7,
+            "amountMinor": -3000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Weekly operating costs"
+          },
+          {
+            "id": "CE-BASE-14",
+            "economicEventId": "BASE-14",
+            "day": 14,
+            "amountMinor": -4000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Weekly operating costs"
+          },
+          {
+            "id": "CE-BASE-21",
+            "economicEventId": "BASE-21",
+            "day": 21,
+            "amountMinor": -4000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Weekly operating costs"
+          },
+          {
+            "id": "CE-BASE-28",
+            "economicEventId": "BASE-28",
+            "day": 28,
+            "amountMinor": -4000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Weekly operating costs"
+          },
+          {
+            "id": "CE-BASE-35",
+            "economicEventId": "BASE-35",
+            "day": 35,
+            "amountMinor": -4000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Weekly operating costs"
+          },
+          {
+            "id": "CE-PAYROLL-40",
+            "economicEventId": "PAYROLL-40",
+            "day": 40,
+            "amountMinor": -3500000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Staff payroll"
+          },
+          {
+            "id": "CE-TAX-40",
+            "economicEventId": "TAX-40",
+            "day": 40,
+            "amountMinor": -2000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Tax authority"
+          },
+          {
+            "id": "CE-SUP-40",
+            "economicEventId": "SUP-40",
+            "day": 40,
+            "amountMinor": -1800000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Supplier B"
+          },
+          {
+            "id": "CE-SPEND-40",
+            "economicEventId": "SPEND-40",
+            "day": 40,
+            "amountMinor": -1200000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Discretionary spend"
+          },
+          {
+            "id": "CE-OTHER-IN-47",
+            "economicEventId": "OTHER-IN-47",
+            "day": 47,
+            "amountMinor": 8000000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Other customers"
+          },
+          {
+            "id": "CE-AR-A-49",
+            "economicEventId": "AR-A-49",
+            "day": 49,
+            "amountMinor": 2500000,
+            "state": "expected",
+            "origin": "base",
+            "label": "Customer A"
+          },
+          {
+            "id": "A-REV",
+            "economicEventId": "AR-A-49",
+            "day": 49,
+            "amountMinor": -2500000,
+            "state": "conditional",
+            "origin": "reversal",
+            "interventionId": "A",
+            "label": "Reverse AR-A-49 @D49"
+          },
+          {
+            "id": "A-NEW",
+            "economicEventId": "AR-A-49",
+            "day": 40,
+            "amountMinor": 2500000,
+            "state": "conditional",
+            "origin": "reinsert",
+            "interventionId": "A",
+            "label": "AR-A-49 moved to D40"
+          },
+          {
+            "id": "A-FEE",
+            "economicEventId": null,
+            "day": 65,
+            "amountMinor": -50000,
+            "state": "conditional",
+            "origin": "cost",
+            "interventionId": "A",
+            "label": "A cost"
+          },
+          {
+            "id": "B-REV",
+            "economicEventId": "SUP-40",
+            "day": 40,
+            "amountMinor": 1800000,
+            "state": "conditional",
+            "origin": "reversal",
+            "interventionId": "B",
+            "label": "Reverse SUP-40 @D40"
+          },
+          {
+            "id": "B-NEW",
+            "economicEventId": "SUP-40",
+            "day": 55,
+            "amountMinor": -1800000,
+            "state": "conditional",
+            "origin": "reinsert",
+            "interventionId": "B",
+            "label": "SUP-40 moved to D55"
+          },
+          {
+            "id": "B-FEE",
+            "economicEventId": null,
+            "day": 65,
+            "amountMinor": -60000,
+            "state": "conditional",
+            "origin": "cost",
+            "interventionId": "B",
+            "label": "B cost"
+          },
+          {
+            "id": "C-REV",
+            "economicEventId": "SPEND-40",
+            "day": 40,
+            "amountMinor": 1200000,
+            "state": "conditional",
+            "origin": "reversal",
+            "interventionId": "C",
+            "label": "Reverse SPEND-40 @D40"
+          },
+          {
+            "id": "C-NEW",
+            "economicEventId": "SPEND-40",
+            "day": 60,
+            "amountMinor": -1200000,
+            "state": "conditional",
+            "origin": "reinsert",
+            "interventionId": "C",
+            "label": "SPEND-40 moved to D60"
+          },
+          {
+            "id": "F-DRAW",
+            "economicEventId": null,
+            "day": 40,
+            "amountMinor": 1500000,
+            "state": "conditional",
+            "origin": "draw",
+            "interventionId": "F",
+            "label": "Facility draw (financing, not revenue)"
+          },
+          {
+            "id": "F-REPAY",
+            "economicEventId": null,
+            "day": 75,
+            "amountMinor": -1600000,
+            "state": "conditional",
+            "origin": "repayment",
+            "interventionId": "F",
+            "label": "Facility repayment incl. cost"
+          }
+        ]
+      },
+      "costMinor": 210000,
+      "effects": [
+        {
+          "id": "A-REV",
+          "economicEventId": "AR-A-49",
+          "day": 49,
+          "amountMinor": -2500000,
+          "state": "conditional",
+          "origin": "reversal",
+          "interventionId": "A",
+          "label": "Reverse AR-A-49 @D49"
+        },
+        {
+          "id": "A-NEW",
+          "economicEventId": "AR-A-49",
+          "day": 40,
+          "amountMinor": 2500000,
+          "state": "conditional",
+          "origin": "reinsert",
+          "interventionId": "A",
+          "label": "AR-A-49 moved to D40"
+        },
+        {
+          "id": "A-FEE",
+          "economicEventId": null,
+          "day": 65,
+          "amountMinor": -50000,
+          "state": "conditional",
+          "origin": "cost",
+          "interventionId": "A",
+          "label": "A cost"
+        },
+        {
+          "id": "B-REV",
+          "economicEventId": "SUP-40",
+          "day": 40,
+          "amountMinor": 1800000,
+          "state": "conditional",
+          "origin": "reversal",
+          "interventionId": "B",
+          "label": "Reverse SUP-40 @D40"
+        },
+        {
+          "id": "B-NEW",
+          "economicEventId": "SUP-40",
+          "day": 55,
+          "amountMinor": -1800000,
+          "state": "conditional",
+          "origin": "reinsert",
+          "interventionId": "B",
+          "label": "SUP-40 moved to D55"
+        },
+        {
+          "id": "B-FEE",
+          "economicEventId": null,
+          "day": 65,
+          "amountMinor": -60000,
+          "state": "conditional",
+          "origin": "cost",
+          "interventionId": "B",
+          "label": "B cost"
+        },
+        {
+          "id": "C-REV",
+          "economicEventId": "SPEND-40",
+          "day": 40,
+          "amountMinor": 1200000,
+          "state": "conditional",
+          "origin": "reversal",
+          "interventionId": "C",
+          "label": "Reverse SPEND-40 @D40"
+        },
+        {
+          "id": "C-NEW",
+          "economicEventId": "SPEND-40",
+          "day": 60,
+          "amountMinor": -1200000,
+          "state": "conditional",
+          "origin": "reinsert",
+          "interventionId": "C",
+          "label": "SPEND-40 moved to D60"
+        },
+        {
+          "id": "F-DRAW",
+          "economicEventId": null,
+          "day": 40,
+          "amountMinor": 1500000,
+          "state": "conditional",
+          "origin": "draw",
+          "interventionId": "F",
+          "label": "Facility draw (financing, not revenue)"
+        },
+        {
+          "id": "F-REPAY",
+          "economicEventId": null,
+          "day": 75,
+          "amountMinor": -1600000,
+          "state": "conditional",
+          "origin": "repayment",
+          "interventionId": "F",
+          "label": "Facility repayment incl. cost"
+        }
+      ],
+      "targetMet": true
+    }
+  },
+  "selectedPlan": {
+    "ids": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "status": "TARGET_MET",
+    "low": 35000,
+    "lowDay": 40,
+    "firstBreachDay": null,
+    "reserveGap": 0,
+    "cost": 2100,
+    "ending": 67900,
+    "datedEffects": [
+      {
+        "id": "A-REV",
+        "day": 49,
+        "date": "2027-02-21",
+        "amount": -25000,
+        "origin": "reversal"
+      },
+      {
+        "id": "A-NEW",
+        "day": 40,
+        "date": "2027-02-12",
+        "amount": 25000,
+        "origin": "reinsert"
+      },
+      {
+        "id": "A-FEE",
+        "day": 65,
+        "date": "2027-03-09",
+        "amount": -500,
+        "origin": "cost"
+      },
+      {
+        "id": "B-REV",
+        "day": 40,
+        "date": "2027-02-12",
+        "amount": 18000,
+        "origin": "reversal"
+      },
+      {
+        "id": "B-NEW",
+        "day": 55,
+        "date": "2027-02-27",
+        "amount": -18000,
+        "origin": "reinsert"
+      },
+      {
+        "id": "B-FEE",
+        "day": 65,
+        "date": "2027-03-09",
+        "amount": -600,
+        "origin": "cost"
+      },
+      {
+        "id": "C-REV",
+        "day": 40,
+        "date": "2027-02-12",
+        "amount": 12000,
+        "origin": "reversal"
+      },
+      {
+        "id": "C-NEW",
+        "day": 60,
+        "date": "2027-03-04",
+        "amount": -12000,
+        "origin": "reinsert"
+      },
+      {
+        "id": "F-DRAW",
+        "day": 40,
+        "date": "2027-02-12",
+        "amount": 15000,
+        "origin": "draw"
+      },
+      {
+        "id": "F-REPAY",
+        "day": 75,
+        "date": "2027-03-19",
+        "amount": -16000,
+        "origin": "repayment"
+      }
+    ],
+    "independentVerification": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "All 91 dated closings recomputed",
+          "ok": true,
+          "detail": "91/91 days match"
+        },
+        {
+          "name": "Low point",
+          "ok": true,
+          "detail": "EGP 35,000"
+        },
+        {
+          "name": "Reserve gap",
+          "ok": true,
+          "detail": "EGP 0"
+        },
+        {
+          "name": "Economic cost",
+          "ok": true,
+          "detail": "EGP 2,100"
+        },
+        {
+          "name": "Ending cash (fees + repayments included)",
+          "ok": true,
+          "detail": "EGP 67,900"
+        },
+        {
+          "name": "Mandatory obligations fixed (payroll, tax, operating)",
+          "ok": true,
+          "detail": "none moved"
+        },
+        {
+          "name": "Target claim honest",
+          "ok": true,
+          "detail": "reserve met"
+        }
+      ]
+    }
+  },
+  "allSubsets": [
+    {
+      "plan": "none",
+      "low": -35000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 35000,
+      "reserveGap": 65000,
+      "cost": 0,
+      "ending": 70000,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A",
+      "low": -10000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 10000,
+      "reserveGap": 40000,
+      "cost": 500,
+      "ending": 69500,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "B",
+      "low": -17000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 17000,
+      "reserveGap": 47000,
+      "cost": 600,
+      "ending": 69400,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "C",
+      "low": -23000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 23000,
+      "reserveGap": 53000,
+      "cost": 0,
+      "ending": 70000,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "F",
+      "low": -20000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 20000,
+      "reserveGap": 50000,
+      "cost": 1000,
+      "ending": 69000,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+B",
+      "low": 8000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 22000,
+      "cost": 1100,
+      "ending": 68900,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+C",
+      "low": 2000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 28000,
+      "cost": 500,
+      "ending": 69500,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+F",
+      "low": 5000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 25000,
+      "cost": 1500,
+      "ending": 68500,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "B+C",
+      "low": -5000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 5000,
+      "reserveGap": 35000,
+      "cost": 600,
+      "ending": 69400,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "B+F",
+      "low": -2000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 2000,
+      "reserveGap": 32000,
+      "cost": 1600,
+      "ending": 68400,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "C+F",
+      "low": -8000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 8000,
+      "reserveGap": 38000,
+      "cost": 1000,
+      "ending": 69000,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+B+C",
+      "low": 20000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 10000,
+      "cost": 1100,
+      "ending": 68900,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+B+F",
+      "low": 23000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 7000,
+      "cost": 2100,
+      "ending": 67900,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+C+F",
+      "low": 17000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 13000,
+      "cost": 1500,
+      "ending": 68500,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "B+C+F",
+      "low": 10000,
+      "firstBreachDay": 40,
+      "negativeShortfall": 0,
+      "reserveGap": 20000,
+      "cost": 1600,
+      "ending": 68400,
+      "reserveFeasible": false
+    },
+    {
+      "plan": "A+B+C+F",
+      "low": 35000,
+      "firstBreachDay": null,
+      "negativeShortfall": 0,
+      "reserveGap": 0,
+      "cost": 2100,
+      "ending": 67900,
+      "reserveFeasible": true
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "baseline",
+      "plan": "none",
+      "low": -35000,
+      "gap": 65000,
+      "cost": 0,
+      "scenarioOnly": false,
+      "rationale": "Frozen expected path. Reference for attribution."
+    },
+    {
+      "id": "primary",
+      "plan": "A+B+C+F",
+      "low": 35000,
+      "gap": 0,
+      "cost": 2100,
+      "scenarioOnly": false,
+      "rationale": "Lexicographic optimum: least negative cash, then least reserve gap, then cost, then action count."
+    },
+    {
+      "id": "lower_cost",
+      "plan": "A+B+C",
+      "low": 20000,
+      "gap": 10000,
+      "cost": 1100,
+      "scenarioOnly": false,
+      "rationale": "Bound: cost < primary and cash ≥ 0. Saves EGP 1,000 but widens the reserve gap."
+    }
+  ],
+  "stress": [
+    {
+      "id": "S1",
+      "title": "Customer A pays 20K of 25K early",
+      "assumption": "Accelerated receipt is partial (20,000 on D40); 5,000 remains expected on original D49.",
+      "applicable": true,
+      "low": 30000,
+      "gap": 0
+    },
+    {
+      "id": "S2",
+      "title": "Customer A acceleration fails",
+      "assumption": "Customer A pays on the original date D49; no acceleration fee is charged.",
+      "applicable": true,
+      "low": 10000,
+      "gap": 20000
+    },
+    {
+      "id": "S3",
+      "title": "Other receipts slip 7 days",
+      "assumption": "OTHER-IN-47 (80,000) arrives on D54 instead of D47.",
+      "applicable": true,
+      "low": 35000,
+      "gap": 0
+    },
+    {
+      "id": "S4",
+      "title": "Operating outflows +10% from W2",
+      "assumption": "BASE-14…BASE-35 each 10% higher (mandatory, still paid in full).",
+      "applicable": true,
+      "low": 19000,
+      "gap": 11000
+    }
+  ],
+  "monteCarlo": {
+    "runs": 1000,
+    "seed": 42,
+    "p10": 10000,
+    "p50": 17000,
+    "p90": 33104.6,
+    "pNegative": 0.044,
+    "pBelowReserve": 0.756,
+    "assumptions": [
+      "A acceleration succeeds with p=0.70 (illustrative)",
+      "If A succeeds, 60–100% paid early; remainder on D49",
+      "B supplier agreement holds with p=0.85 (illustrative)",
+      "OTHER-IN-47 slips 0–10 days uniformly",
+      "Mandatory obligations fixed in every run"
+    ],
+    "note": "Illustrative, uncalibrated distributions; not a probability of real outcomes."
+  },
+  "limitations": [
+    "Exact enumeration oracle is valid for this small discrete fixture only.",
+    "HiGHS OPTIMAL/INFEASIBLE apply to the modeled objective, interventions, dates and tolerances only.",
+    "All events in a day net at end of day; intraday liquidity not modeled.",
+    "Synthetic data; no real cash, bank, or counterparty confirmation."
+  ]
+}

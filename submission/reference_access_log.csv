@@ -1,0 +1,13 @@
+reference,access_type,result,notes
+THIRVIVE_NEXT_Master_Specification_v2_EN.docx,Full text extraction,Read in full (Parts A–D),Images not OCR'd; captions read
+THIRVIVE_NEXT_References_and_Tests.zip,Extracted,All files present,verify_fixture.py run: PASS
+D1–D6 GitHub repos,git clone (read-only to /tmp),Accessible,"HEADs: D1 f322ca9, D2 45f0956, D3 a2c12b2 (= pinned), D4 7242c2b, D5 b6680c1, D6 eaefabf"
+thirvive-design-1..7.vercel.app (root),Headless Chromium render 1440×900,All 7 rendered,Visual inspection of screenshots only; no deep interaction
+thirvive-design-3/4.vercel.app/world,Headless Chromium + HTTP,Vercel 404 NOT_FOUND,Direct deep link lacks SPA rewrite; root navigation not exercised
+D7 standalone HTML + screenshots,File inspection,Accessible,Desktop/mobile screenshots viewed
+Figma Make links (6),HTTP only,200 login shell; content NOT accessed,Requires authenticated Figma session
+Mini AI Agency,HTTP + headless screenshot,HTTP 200; screenshot failed (timeout),Relied on spec description for experience details
+makkook.ai/dios,Headless DOM text,Accessible,Public positioning text read; no algorithm inspection
+WareTrack MP4,Not played,Frames contact sheet inspected instead,
+Neon dashboard / Realistic city images,Viewed,Accessible,Inspiration only; values not used as truth
+highs.dev / OR-Tools / Agicap / Kyriba,HTTP check (highs.dev, OR-Tools),200,Agicap/Kyriba not fetched; market context only

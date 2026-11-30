@@ -1,0 +1,9 @@
+criterion,weight_pct,candidate_self_rating_0_10,weighted_points,status,evidence_and_caveats
+Mathematical decision intelligence,25,8,20.0,PROVISIONAL (self-assessed),"HiGHS MILP lexicographic strict+diagnostic, exact oracle, beam benchmark, independent verifier, stress + seeded MC, alternatives via objective bounds. Limited to fixture's binary date moves; no continuous amounts/variable-date MILP yet."
+3D experience and visual quality,20,7,14.0,PROVISIONAL (self-assessed),"Real R3F city, model-driven core/packets, focus, HQ pavilion with status workstations, parallel worlds. Procedural geometry (no licensed GLB assets); no post-processing bloom."
+Financial accuracy and trust,15,8,12.0,PROVISIONAL (self-assessed),"70/70 CORE checks, 25/25 D3 checks, verifier PASS; dedup, approvals, stale invalidation, bank-only outcomes. Client-side only; no server authority."
+UX and simplicity,15,7,10.5,PROVISIONAL (self-assessed),"Mission guide with next step, inspector, mobile sheets, RTL. Not user-tested with owners."
+Engineering architecture,10,8,8.0,PROVISIONAL (self-assessed),"Pure CORE modules shared by UI, tools, Node tests and report; typed; D3 preserved unchanged."
+Innovation and differentiation,10,7,7.0,PROVISIONAL (self-assessed),"Chain reaction deltas, synchronized parallel worlds, tool-grounded AI Board with dissent."
+Performance and responsiveness,5,NOT TESTED,—,NOT TESTED on GPU hardware,"Only measured in headless Chromium with SwiftShader software GL (6–18 fps, load ~0.3 s DOMContentLoaded, canvas ~0.7 s). Real-device FPS not measured."
+TOTAL,100,—,71.5 / 95 scored (provisional),PROVISIONAL,"Performance (5%) not scored; weights not redistributed. Independent reviewers must re-score."

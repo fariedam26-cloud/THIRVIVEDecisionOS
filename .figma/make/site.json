@@ -1,0 +1,10 @@
+{
+  "description": "An interactive financial decision platform that helps business teams inspect cash flow, compare optimized plans, and approve data-backed actions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
